@@ -66,14 +66,14 @@
 
 ## 📈 Plots
 ### Time vs n
-![Time vs n](time_vs_n.png)
+![Time vs n](docs/time_vs_n.png)
 
 ### Depth vs n
-![Depth vs n](depth_vs_n.png)
+![Depth vs n](docs/depth_vs_n.png)
 
 ---
 
-📊 Full dataset: [assignment1_metrics.csv](assignment1_metrics.csv)
+📊 Full dataset: [assignment1_metrics.csv](docs/assignment1_metrics.csv)
 
  
 ## 📌 Summary
@@ -88,4 +88,5 @@
 
 - **Alignment**:  
   Results match theory closely, with minor deviations due to caching and memory management overhead.  
-# algorithmass1
+
+# DAAlgorithms1
